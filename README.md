@@ -115,6 +115,7 @@ examples/falsifiers      readable .wat falsifiers
 examples/demo.py         the six scenes above, end to end
 docs/SPEC.md             wire format: kinds 47001–47007
 docs/BUZZ.md             how this attaches to a Buzz deployment
+docs/R-Crucible-01-plan.md  language plan: Èṣù Rust gate, judging rules stay in the .wat files
 ```
 
 ## Try it
